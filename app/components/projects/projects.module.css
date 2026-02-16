@@ -1,0 +1,215 @@
+.ProjectsContainer {
+  width: 100%;
+  padding: 6rem 2rem;
+}
+
+.ProjectsWrapper {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+/* ================= TEXT ================= */
+.aboutText {
+  text-align: center;
+  margin-bottom: 4rem;
+}
+
+.aboutText h3 {
+  font-size: 16px;
+  letter-spacing: 3px;
+  color: #a5b4fc;
+  margin-bottom: 12px;
+}
+
+.aboutText h1 {
+  font-size: clamp(2.4rem, 4vw, 3rem);
+  font-weight: 800;
+  margin-bottom: 14px;
+  color: white;
+}
+
+.aboutText p {
+  max-width: 720px;
+  margin: 0 auto;
+  color: #cbd5f5;
+  line-height: 1.7;
+}
+/* ================= CATEGORY BUTTONS ================= */
+.categoryButtons {
+  display: flex;
+  justify-content: center;
+  gap: 16px;
+  margin-bottom: 3rem;
+  flex-wrap: wrap;
+}
+
+.categoryBtn {
+  padding: 8px 20px;
+  border-radius: 999px;
+  font-size: 0.85rem;
+  font-weight: 600;
+  background: rgba(255, 255, 255, 0.06);
+  color: #cbd5f5;
+  border: 1px solid rgba(255, 255, 255, 0.15);
+  cursor: pointer;
+  transition: all 0.3s ease;
+  backdrop-filter: blur(10px);
+}
+
+.categoryBtn:hover {
+  background: linear-gradient(90deg, #6366f1, #8b5cf6);
+  color: #fff;
+  border-color: #8b5cf6;
+  transform: translateY(-2px);
+  box-shadow: 0 12px 30px rgba(99, 102, 241, 0.35);
+}
+
+.categoryBtn.active {
+  background: linear-gradient(90deg, #6366f1, #8b5cf6);
+  color: #fff;
+  border-color: #8b5cf6;
+}
+
+
+/* ================= GRID ================= */
+.projectsGrid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 28px;
+}
+
+/* ================= CARD ================= */
+.projectCard {
+  position: relative;
+  background: rgba(255, 255, 255, 0.04);
+  border-radius: 24px;
+  padding: 32px;
+
+  backdrop-filter: blur(14px);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+
+  transition: all 0.45s ease;
+}
+
+.projectCard:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 35px 70px rgba(0, 0, 0, 0.3);
+}
+
+/* ================= TOP ================= */
+.cardTop {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 20px;
+}
+
+.projectIndex {
+  font-size: 2rem;
+  font-weight: 800;
+  opacity: 0.12;
+  color: #a5b4fc;
+}
+
+/* ================= CONTENT ================= */
+.projectCard h2 {
+  font-size: 1.4rem;
+  margin-bottom: 12px;
+  color: #e0e7ff;
+}
+
+.projectCard p {
+  font-size: 0.95rem;
+  line-height: 1.7;
+  color: #cbd5f5;
+  margin-bottom: 20px;
+}
+/* ================= IMAGE ================= */
+.imageWrapper {
+  width: 100%;
+  height: 190px;
+  border-radius: 18px;
+  overflow: hidden;
+  margin-bottom: 22px;
+
+  background: rgba(255, 255, 255, 0.08);
+}
+
+.imageWrapper img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+
+  transition: transform 0.6s ease;
+}
+
+.projectCard:hover .imageWrapper img {
+  transform: scale(1.08);
+}
+
+/* ================= TECH STACK ================= */
+.techStack {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-bottom: 26px;
+}
+
+.techStack span {
+  font-size: 0.75rem;
+  padding: 6px 12px;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.1);
+  color: #e5e7eb;
+}
+
+/* ================= BUTTON ================= */
+.projectBtn {
+  display: inline-block;
+  font-size: 0.9rem;
+  font-weight: 600;
+  color: #fff;
+  padding: 10px 18px;
+  border-radius: 12px;
+
+  background: linear-gradient(90deg, #6366f1, #8b5cf6);
+  text-decoration: none;
+
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.projectBtn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 12px 30px rgba(99, 102, 241, 0.45);
+}
+/* ================= SHOW MORE BUTTON ================= */
+.showMoreWrapper {
+  display: flex;
+  justify-content: center;
+  margin-top: 3rem;
+}
+
+.showMoreBtn {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 12px 24px;
+  border-radius: 30px;
+  background: linear-gradient(90deg, #6366f1, #8b5cf6);
+  color: #fff;
+  font-weight: 600;
+  font-size: 0.95rem;
+  text-decoration: none;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.showMoreBtn:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 14px 35px rgba(99, 102, 241, 0.45);
+}
+
+/* ================= RESPONSIVE ================= */
+@media (max-width: 900px) {
+  .projectsGrid {
+    grid-template-columns: 1fr;
+  }
+}

@@ -1,0 +1,106 @@
+.navbarContainer {
+  width: 100%;
+  background-color: white;
+  border-bottom: 1px solid #eee;
+}
+  .navbarWrapper {
+  width: auto;
+  padding: 10px 24px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+/* Left */
+.leftSection {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+.leftSection span{
+    font-size: 25px;
+    color: black;
+}
+.icon {
+    font-size: 20px;
+    background: linear-gradient(to right, #2563eb, #7c3aed);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+
+.leftSection h3 {
+  font-size: 18px;   /* 🔥 smaller text */
+  margin: 0;
+}
+
+/* Right */
+.rightSection {
+  display: flex;
+  align-items: center;
+  gap: 18px;   /* 🔥 tighter spacing */
+}
+
+/* Nav list */
+  .navList {
+  list-style: none;
+  display: flex;
+  gap: 10px;   /* 🔽 reduced */
+  margin: 0;
+  padding: 0;
+
+}
+
+.navList li {
+  font-size: 14px;
+  margin: 10px;
+  gap: 10px;
+  cursor: pointer;
+  text-decoration: none;
+  font-weight: 400;
+}
+.navList li a {
+  text-decoration: none;
+  color: inherit;
+  font-weight: 500;
+  transition: color 0.3s ease;
+}
+
+.navList li a:hover {
+  color: #6366f1; /* soft indigo / professional */
+  font-size: 18px;
+  font-weight: 600;
+}
+
+/* Toggle */
+.toggleBtn {
+  font-size: 20px;
+  padding: 4px;
+  background: none;
+  border: none;
+  cursor: pointer;
+  /* background: rgb(231, 226, 226); */
+  border-radius: 50%;
+}
+
+/* Moon (light mode) */
+.navbarContainer:not(.dark) .toggleBtn {
+  color: #6366f1; /* dark gray */
+}
+
+/* Sun (dark mode) */
+.dark .toggleBtn {
+  background: #6366f1;;
+  color: #facc15; /* yellow sun */
+}
+
+/* Hire Me */
+.hireBtn {
+padding: 12px 24px;
+  font-size: 13px;
+  border: none;
+  border-radius: 6px;
+  background: linear-gradient(to right, #2563eb, #7c3aed);
+  color: white;
+  text-decoration: none;
+}

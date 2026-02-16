@@ -1,0 +1,268 @@
+.hero {
+  position: relative;
+  min-height: 100vh;
+  width: 100%;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  overflow: hidden;
+}
+
+/* ================= CONTENT ================= */
+.heroContent {
+  position: relative;
+  z-index: 2;
+
+  min-height: 100vh;
+  width: 100%;
+
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+
+  padding: 2rem;
+  padding-top: 18vh;
+  padding-bottom: 6rem;
+  text-align: center;
+}
+
+/* ================= GREETING ================= */
+.greeting {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.greeting h3 {
+  font-size: 18px;
+  letter-spacing: 4px;
+  color: #a5b4fc;
+
+  opacity: 0;
+  animation: fadeUp 0.8s ease forwards;
+}
+
+/* ================= NAME ================= */
+.name {
+  font-size: clamp(3.8rem, 6vw, 5rem);
+  font-weight: 900;
+  line-height: 1.05;
+  letter-spacing: -1px;
+
+  background: linear-gradient(
+    90deg,
+    #c7d2fe,
+    #f472b6,
+    #a5b4fc
+  );
+  background-size: 300%;
+  -webkit-background-clip: text;
+  color: transparent;
+
+  text-shadow:
+    0 0 25px rgba(165, 180, 252, 0.25),
+    0 0 60px rgba(244, 114, 182, 0.15);
+
+  opacity: 0;
+  clip-path: inset(0 100% 0 0);
+
+  animation:
+    revealName 1.2s cubic-bezier(.2,.8,.2,1) forwards 0.25s,
+    gradientFlow 7s linear infinite;
+}
+
+/* ================= ROLE (SMOOTH LOOP) ================= */
+.role {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 12px;
+
+  font-size: 1.45rem;
+  color: #c7d2fe;
+  margin-top: 8px;
+}
+
+.role span {
+  animation: roleFloat 6s ease-in-out infinite;
+}
+
+.role span:nth-child(1) {
+  animation-delay: 0s;
+}
+
+.role span:nth-child(2) {
+  animation-delay: 0.2s;
+  opacity: 0.6;
+}
+
+.role span:nth-child(3) {
+  animation-delay: 0.4s;
+}
+
+/* dot */
+.dot {
+  opacity: 0.6;
+  font-weight: 600;
+}
+
+/* ================= ABOUT ================= */
+.greeting p {
+  max-width: 680px;
+  margin: 1.6rem auto 0;
+  line-height: 1.75;
+  color: #cbd5f5;
+  font-size: 1.05rem;
+
+  opacity: 0;
+  animation: fadeUp 0.8s ease forwards 1s;
+}
+
+/* ================= BUTTONS ================= */
+.btn {
+  margin-top: 2.6rem;
+  display: flex;
+  gap: 18px;
+  justify-content: center;
+
+  opacity: 0;
+  animation: fadeUp 0.8s ease forwards 1.3s;
+}
+
+.primaryBtn {
+  background: linear-gradient(90deg, #6366f1, #8b5cf6);
+  color: #fff;
+  padding: 14px 32px;
+  border-radius: 14px;
+  border: none;
+  cursor: pointer;
+  font-weight: 600;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  text-decoration: none;
+}
+
+.primaryBtn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 12px 30px rgba(99, 102, 241, 0.35);
+}
+
+.secondaryBtn {
+  background: transparent;
+  color: #c7d2fe;
+  border: 1px solid rgba(255, 255, 255, 0.25);
+  padding: 14px 32px;
+  border-radius: 14px;
+  cursor: pointer;
+  transition: background 0.3s ease, transform 0.3s ease;
+  text-decoration: none;
+}
+
+.secondaryBtn:hover {
+  background: rgba(255, 255, 255, 0.08);
+  transform: translateY(-2px);
+}
+
+
+/* ================= SOCIAL ================= */
+.socialMediaIcon {
+  margin-top: 4rem;
+  display: flex;
+  justify-content: center;
+  gap: 26px;
+  color: white;
+}
+.socialMediaIcon a{
+  color: white;
+}
+
+.socialMediaIcon svg {
+  font-size: 1.6rem;
+  opacity: 0.85;
+  transition: transform 0.3s ease, opacity 0.3s ease;
+}
+
+.socialMediaIcon svg:hover {
+  transform: translateY(-4px) scale(1.08);
+  opacity: 1;
+}
+
+/* ================= DOWN ARROW ================= */
+.downArrow {
+  position: absolute;
+  bottom: 24px;
+  left: 50%;
+  transform: translateX(-50%);
+
+  font-size: 3.2rem;
+  color: #a5b4fc;
+  opacity: 0.9;
+
+  animation: bounce 1.8s ease-in-out infinite;
+}
+
+/* ================= ANIMATIONS ================= */
+@keyframes fadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(18px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes revealName {
+  from {
+    clip-path: inset(0 100% 0 0);
+    opacity: 0;
+  }
+  to {
+    clip-path: inset(0 0 0 0);
+    opacity: 1;
+  }
+}
+
+@keyframes gradientFlow {
+  to {
+    background-position: 300%;
+  }
+}
+
+/* role animation */
+@keyframes roleFloat {
+  0% {
+    transform: translateY(0);
+    opacity: 0.85;
+    text-shadow: none;
+  }
+
+  40% {
+    transform: translateY(-4px);
+    opacity: 1;
+    text-shadow: 0 0 12px rgba(165, 180, 252, 0.35);
+  }
+
+  60% {
+    transform: translateY(-4px);
+    opacity: 1;
+  }
+
+  100% {
+    transform: translateY(0);
+    opacity: 0.85;
+    text-shadow: none;
+  }
+}
+
+@keyframes bounce {
+  0%, 100% {
+    transform: translateX(-50%) translateY(0);
+  }
+  50% {
+    transform: translateX(-50%) translateY(10px);
+  }
+}

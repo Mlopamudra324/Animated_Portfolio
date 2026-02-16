@@ -1,0 +1,25 @@
+.appRoot {
+  position: relative;
+  min-height: 100vh;
+  width: 100%;
+
+  background:
+    radial-gradient(circle at top, rgba(99, 102, 241, 0.22), transparent 60%),
+    linear-gradient(135deg, #020617, #0f172a);
+
+  overflow-x: hidden;
+}
+
+.pageContent {
+  position: relative;
+  z-index: 2;
+}
+.endLine {
+  width: 80%;                /* adjust length of line */
+  max-width: 1200px;
+  height: 2px;               /* thickness of line */
+  background-color: #6366f1; /* color of the line */
+  margin: 4rem auto 2rem;    /* spacing from content and bottom */
+  border-radius: 2px;        /* slightly rounded edges */
+  opacity: 0.8;              /* subtle effect */
+}
